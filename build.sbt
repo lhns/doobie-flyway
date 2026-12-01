@@ -11,7 +11,7 @@ val V = new {
   val doobie = "1.0.0-RC14"
   val flyway = "13.12.1"
   val h2 = "2.5.252"
-  val logbackClassic = "1.6.6"
+  val logbackClassic = "1.6.8"
   val munit = "1.3.6"
   val munitCatsEffect = "2.2.1"
 }
