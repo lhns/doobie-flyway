@@ -12,7 +12,7 @@ val V = new {
   val flyway = "13.12.1"
   val h2 = "2.5.252"
   val logbackClassic = "1.6.6"
-  val munit = "1.3.6"
+  val munit = "1.3.7"
   val munitCatsEffect = "2.2.1"
 }
 
